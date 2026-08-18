@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taller Mecánico en Villa Adelina | S&amp;R — Mecánica, Frenos y Scanner</title>
+  <meta name="description" content="Taller mecánico en Villa Adelina, Vicente López. Scanner, frenos, suspensión e inyección. Presupuesto claro antes de tocar el auto. Agendá tu turno." />
+  <meta name="theme-color" content="#0B0B0C" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tallermecanicosyr.com.ar/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="Taller Mecánico S&amp;R" />
+  <meta property="og:title" content="Taller Mecánico S&amp;R — Villa Adelina, Zona Norte" />
+  <meta property="og:description" content="Diagnóstico con scanner, frenos, suspensión e inyección electrónica. Presupuesto claro antes de tocar el auto." />
+  <meta property="og:url" content="https://tallermecanicosyr.com.ar/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Taller Mecánico S&amp;R — Villa Adelina, Zona Norte" />
+  <meta name="twitter:description" content="Diagnóstico con scanner, frenos, suspensión e inyección electrónica. Presupuesto claro antes de tocar el auto." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Design tokens — single source of truth for the whole page.
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0B0B0C',
+            surface: '#141416',
+            surface2: '#1C1C20',
+            line: '#2A2A2F',
+            fg: '#FAFAFA',
+            muted: '#A1A1AA',
+            accent: '#F59E0B',
+            accentHover: '#FBBF24'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif']
+          },
+          maxWidth: {
+            content: '1180px'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+    /* Global focus ring — amber, always visible on keyboard nav. */
+    :focus-visible {
+      outline: 2px solid #F59E0B;
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Subtle industrial texture: fine grid + diagonal hatch, very low opacity. */
+    .hero-texture::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        repeating-linear-gradient(0deg, rgba(250,250,250,0.035) 0 1px, transparent 1px 64px),
+        repeating-linear-gradient(90deg, rgba(250,250,250,0.035) 0 1px, transparent 1px 64px),
+        repeating-linear-gradient(135deg, rgba(245,158,11,0.05) 0 1px, transparent 1px 12px);
+      mask-image: radial-gradient(120% 90% at 50% 0%, #000 15%, transparent 78%);
+      -webkit-mask-image: radial-gradient(120% 90% at 50% 0%, #000 15%, transparent 78%);
+    }
+
+    /* Warm glow anchored behind the hero headline. */
+    .hero-glow::after {
+      content: '';
+      position: absolute;
+      top: -18%;
+      left: -10%;
+      width: 55%;
+      height: 90%;
+      pointer-events: none;
+      background: radial-gradient(closest-side, rgba(245,158,11,0.13), transparent 72%);
+    }
+
+    /* Dark scrim so Unsplash placeholders sit inside the dark theme. */
+    .photo-scrim { background-image: linear-gradient(to top, rgba(11,11,12,0.92) 0%, rgba(11,11,12,0.45) 45%, rgba(11,11,12,0.25) 100%); }
+
+    /* Native date/select controls default to a light UI on dark backgrounds. */
+    input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(1) opacity(0.55); cursor: pointer; }
+    select { -webkit-appearance: none; appearance: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+
+<body class="bg-ink font-sans text-fg antialiased selection:bg-accent selection:text-ink">
+
+  <a href="#hero" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:font-semibold focus:text-ink">Saltar al contenido</a>
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="sticky top-0 z-50 border-b border-line bg-ink/80 backdrop-blur-md">
+    <div class="mx-auto flex h-16 max-w-content items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+
+      <a href="#hero" class="flex items-center gap-3" aria-label="Taller Mecánico S&amp;R — Inicio">
+        <!-- TEMP: reemplazar por logo real del cliente (PNG/SVG) -->
+        <svg class="h-9 w-9 shrink-0 text-accent" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22.25" stroke="currentColor" stroke-width="1.5" />
+          <path d="M24 6.5v-4M24 45.5v-4M41.5 24h4M2.5 24h4M36.4 11.6l2.9-2.9M8.7 39.3l2.9-2.9M36.4 36.4l2.9 2.9M8.7 8.7l2.9 2.9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="24" cy="24" r="16.5" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.5" />
+          <text x="24" y="29" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="currentColor" letter-spacing="-0.5">S&amp;R</text>
+        </svg>
+        <span class="flex flex-col leading-none">
+          <span class="text-[15px] font-extrabold tracking-tight text-fg">Taller Mecánico S&amp;R</span>
+          <span class="mt-1 hidden text-[10px] uppercase tracking-[0.22em] text-muted sm:block">Villa Adelina</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-8 md:flex" aria-label="Navegación principal">
+        <a href="#servicios" class="text-sm font-medium text-muted transition hover:text-fg">Servicios</a>
+        <a href="#proceso" class="text-sm font-medium text-muted transition hover:text-fg">Cómo trabajamos</a>
+        <a href="#ubicacion" class="text-sm font-medium text-muted transition hover:text-fg">Ubicación</a>
+      </nav>
+
+      <a href="#turno" class="shrink-0 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-accentHover">
+        <span class="hidden sm:inline">Agendar turno</span>
+        <span class="sm:hidden">Turno</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================= 1. HERO ============================= -->
+    <section id="hero" class="hero-texture hero-glow relative overflow-hidden border-b border-line">
+      <div class="relative z-10 mx-auto max-w-content px-4 py-16 sm:px-6 sm:py-20 lg:grid lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-28">
+
+        <div class="lg:col-span-6 lg:pt-4">
+          <p class="text-xs uppercase tracking-[0.2em] text-accent">Villa Adelina · Vicente López · Zona Norte</p>
+
+          <h1 class="mt-5 text-4xl font-extrabold leading-[1.05] tracking-tight text-fg sm:text-5xl lg:text-[3.4rem]">
+            Tu auto en manos de mecánicos que te explican todo
+          </h1>
+
+          <p class="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
+            Taller Mecánico S&amp;R. Diagnóstico con scanner, frenos, suspensión e inyección electrónica. Presupuesto claro antes de tocar el auto.
+          </p>
+
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <a href="#turno" class="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-ink transition hover:bg-accentHover">
+              Agendar turno
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a href="https://wa.me/5491158005408?text=Hola!%20Vi%20la%20web%20del%20taller%20y%20quer%C3%ADa%20consultar%20por%20un%20turno." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-surface px-6 py-3.5 text-base font-semibold text-fg transition hover:border-accent/40 hover:bg-surface2">
+              <svg class="h-5 w-5 text-accent" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.19-.53.06-.25-.12-1.05-.38-1.99-1.23-.74-.65-1.23-1.46-1.38-1.71-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.35-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.24-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z" /></svg>
+              Escribinos por WhatsApp
+            </a>
+          </div>
+
+          <!-- Trust strip: only verifiable, first-party facts. No invented reviews or ratings. -->
+          <ul class="mt-10 flex flex-col gap-3 border-t border-line pt-7 text-sm text-muted sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:gap-y-3">
+            <li class="flex items-center gap-2.5">
+              <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+              +1.700 seguidores en Instagram
+            </li>
+            <li class="hidden h-4 w-px bg-line sm:block" aria-hidden="true"></li>
+            <li class="flex items-center gap-2.5">
+              <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+              Trabajos documentados en YouTube
+            </li>
+            <li class="hidden h-4 w-px bg-line sm:block" aria-hidden="true"></li>
+            <li class="flex items-center gap-2.5">
+              <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+              A 5 min de la estación Villa Adelina
+            </li>
+          </ul>
+        </div>
+
+        <div class="mt-14 lg:col-span-6 lg:mt-0">
+          <div class="relative">
+            <!-- TEMP: reemplazar por foto real del taller -->
+            <div class="relative overflow-hidden rounded-xl border border-line bg-surface2">
+              <img
+                src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80"
+                alt="Mecánico con overol trabajando bajo el capó abierto de una camioneta dentro del taller"
+                width="1200" height="900"
+                class="h-[360px] w-full object-cover sm:h-[460px] lg:h-[540px]" />
+              <div class="photo-scrim pointer-events-none absolute inset-0" aria-hidden="true"></div>
+            </div>
+
+            <div class="absolute -bottom-5 left-4 right-4 rounded-xl border border-line bg-surface/95 p-4 backdrop-blur-sm sm:left-6 sm:right-auto sm:w-[19rem]">
+              <p class="text-xs uppercase tracking-[0.2em] text-accent">Llamanos ahora</p>
+              <a href="tel:+541158005408" class="mt-2 block text-2xl font-extrabold tracking-tight text-fg transition hover:text-accent">11 5800-5408</a>
+              <p class="mt-1 text-sm text-muted">Lun a Vie 9 a 18 · Sáb 9 a 13</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================= 2. SERVICIOS ============================= -->
+    <section id="servicios" class="border-b border-line">
+      <div class="mx-auto max-w-content px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+
+        <div class="max-w-2xl">
+          <p class="text-xs uppercase tracking-[0.2em] text-accent">Qué hacemos</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">Todo lo que tu auto necesita, en un solo lugar</h2>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+
+          <article class="group rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+            <svg class="h-6 w-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15.5 3.5a5 5 0 0 0-4.6 6.9L3.6 17.7a2 2 0 1 0 2.8 2.8l7.3-7.3a5 5 0 0 0 6.3-6.4l-2.9 2.9-2.8-.7-.7-2.8 2.9-2.9a5 5 0 0 0-1-.8Z" />
+            </svg>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Mecánica en general</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Service completo, correas, embragues y distribución.</p>
+          </article>
+
+          <article class="group rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+            <svg class="h-6 w-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3.25" />
+              <path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6" />
+            </svg>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Frenos</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Pastillas, discos, cintas y purgado. Revisión sin cargo.</p>
+          </article>
+
+          <article class="group rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+            <svg class="h-6 w-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 3h12M6 21h12" />
+              <path d="M17 5.5 7 8.4l10 2.9-10 2.9 10 2.9-10 2.4" />
+            </svg>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Suspensión</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Amortiguadores, espirales, bujes y esos ruidos raros.</p>
+          </article>
+
+          <article class="group rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+            <svg class="h-6 w-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13.2 2 4.5 13.4h6.3L9.9 22l8.7-11.4h-6.3L13.2 2Z" />
+            </svg>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Inyección electrónica</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Fallas de arranque, tirones y consumo alto.</p>
+          </article>
+
+          <article class="group rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+            <svg class="h-6 w-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 15v6M9.4 10.4 4.2 7.4M14.6 10.4l5.2-3" />
+            </svg>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Tren delantero</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Parrillas, rótulas, homocinéticas y alineación.</p>
+          </article>
+
+          <article class="group rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+            <svg class="h-6 w-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="4" width="19" height="13" rx="2" />
+              <path d="M6 10.8h2.1l1.5-3.2 2.2 6.2 1.6-3H18" />
+              <path d="M8.5 20.5h7" />
+            </svg>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Scaneo computarizado</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Leemos los códigos reales del auto, no adivinamos.</p>
+          </article>
+
+          <article class="group rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+            <svg class="h-6 w-6 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2.5v19M3.8 7.2l16.4 9.6M20.2 7.2 3.8 16.8" />
+              <path d="M12 6.2 9.6 8.6M12 6.2l2.4 2.4M12 17.8l-2.4-2.4M12 17.8l2.4-2.4" />
+            </svg>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Aire acondicionado</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Carga de gas, detección de fugas y compresor.</p>
+          </article>
+
+          <article class="rounded-xl border border-accent/60 bg-surface p-6 transition hover:border-accent">
+            <h3 class="text-lg font-bold tracking-tight text-accent">¿No sabés qué le pasa?</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Traelo y lo escaneamos. Te decimos qué falla antes de cobrarte una reparación.</p>
+            <a href="#turno" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-fg transition hover:text-accent">
+              Pedir diagnóstico
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= 3. CÓMO TRABAJAMOS ============================= -->
+    <section id="proceso" class="border-b border-line bg-surface/30">
+      <div class="mx-auto max-w-content px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+
+        <div class="max-w-2xl">
+          <p class="text-xs uppercase tracking-[0.2em] text-accent">Cómo trabajamos</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">Vas a saber exactamente qué le hacemos a tu auto</h2>
+        </div>
+
+        <ol class="mt-12 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <li class="rounded-xl border border-line bg-surface p-7 transition hover:border-accent/40">
+            <span class="block text-4xl font-extrabold tracking-tight text-accent/45">01</span>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Diagnóstico antes que presupuesto</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-muted">Escaneamos y revisamos primero. Te decimos qué falla, qué es urgente y qué puede esperar.</p>
+          </li>
+          <li class="rounded-xl border border-line bg-surface p-7 transition hover:border-accent/40">
+            <span class="block text-4xl font-extrabold tracking-tight text-accent/45">02</span>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Trabajo a la vista</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-muted">Subimos cada reparación a YouTube e Instagram. Mirá cómo trabajamos antes de traer el auto.</p>
+          </li>
+          <li class="rounded-xl border border-line bg-surface p-7 transition hover:border-accent/40">
+            <span class="block text-4xl font-extrabold tracking-tight text-accent/45">03</span>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-fg">Sin sorpresas en la factura</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-muted">Te pasamos el presupuesto por WhatsApp y arrancamos recién cuando lo aprobás.</p>
+          </li>
+        </ol>
+
+        <!-- TEMP: reemplazar por foto real del taller -->
+        <div class="relative mt-6 overflow-hidden rounded-xl border border-line bg-surface2">
+          <img
+            src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1600&q=80"
+            alt="Pared de herramientas de un taller mecánico con llaves, tubos y dados ordenados en el tablero"
+            width="1600" height="900"
+            class="absolute inset-0 h-full w-full object-cover" />
+          <div class="photo-scrim absolute inset-0" aria-hidden="true"></div>
+          <div class="relative px-6 py-16 sm:px-10 sm:py-20 lg:px-14">
+            <h3 class="max-w-xl text-2xl font-extrabold tracking-tight text-fg sm:text-3xl">180 reparaciones publicadas. Mirá el trabajo real.</h3>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href="https://www.youtube.com/@cristianrivero5112" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-ink transition hover:bg-accentHover">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.8-.5-5.6a2.9 2.9 0 0 0-2-2C18.7 4 12 4 12 4s-6.7 0-8.5.4a2.9 2.9 0 0 0-2 2C1 8.2 1 12 1 12s0 3.8.5 5.6c.3 1 1 1.8 2 2C5.3 20 12 20 12 20s6.7 0 8.5-.4a2.9 2.9 0 0 0 2-2C23 15.8 23 12 23 12ZM9.8 15.4V8.6l5.9 3.4-5.9 3.4Z" /></svg>
+                Ver el canal de YouTube
+              </a>
+              <a href="https://www.instagram.com/tallermecanico_syr/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-ink/60 px-5 py-3 text-sm font-semibold text-fg backdrop-blur-sm transition hover:border-accent/40 hover:bg-surface2">
+                <svg class="h-5 w-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M17.2 6.8h.01" />
+                </svg>
+                Seguinos en Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================= 4. UBICACIÓN Y HORARIOS ============================= -->
+    <section id="ubicacion" class="border-b border-line">
+      <div class="mx-auto max-w-content px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+
+        <div class="max-w-2xl">
+          <p class="text-xs uppercase tracking-[0.2em] text-accent">Dónde estamos</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">Villa Adelina, Zona Norte</h2>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-10">
+
+          <ul class="flex flex-col gap-4">
+            <!-- CONFIRMAR dirección exacta con el cliente -->
+            <li class="flex gap-4 rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+              <svg class="h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10.2c0 5.8-8 11.8-8 11.8s-8-6-8-11.8a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="2.75" />
+              </svg>
+              <div>
+                <h3 class="text-xs uppercase tracking-[0.2em] text-muted">Dirección</h3>
+                <p class="mt-2 text-base font-semibold text-fg">Vicente López 1605</p>
+                <p class="text-sm text-muted">Villa Adelina, Buenos Aires</p>
+              </div>
+            </li>
+
+            <li class="flex gap-4 rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+              <svg class="h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21.5 16.9v2.9a2 2 0 0 1-2.2 2 19.6 19.6 0 0 1-8.5-3 19.3 19.3 0 0 1-5.9-5.9 19.6 19.6 0 0 1-3-8.6 2 2 0 0 1 2-2.2h2.9a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.7a2 2 0 0 1-.5 2.1L7.7 9.9a15.8 15.8 0 0 0 5.9 5.9l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z" />
+              </svg>
+              <div>
+                <h3 class="text-xs uppercase tracking-[0.2em] text-muted">Teléfono / WhatsApp</h3>
+                <a href="tel:+541158005408" class="mt-2 block text-base font-semibold text-fg transition hover:text-accent">11 5800-5408</a>
+                <a href="https://wa.me/5491158005408?text=Hola!%20Vi%20la%20web%20del%20taller%20y%20quer%C3%ADa%20consultar%20por%20un%20turno." target="_blank" rel="noopener" class="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-accent transition hover:text-accentHover">
+                  Escribinos por WhatsApp
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </li>
+
+            <!-- CONFIRMAR horarios con el cliente -->
+            <li class="flex gap-4 rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+              <svg class="h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 6.8V12l3.4 2" />
+              </svg>
+              <div>
+                <h3 class="text-xs uppercase tracking-[0.2em] text-muted">Horarios</h3>
+                <p class="mt-2 text-base font-semibold text-fg">Lunes a Viernes 9:00 – 18:00</p>
+                <p class="text-sm text-muted">Sábados 9:00 – 13:00</p>
+              </div>
+            </li>
+
+            <li class="flex gap-4 rounded-xl border border-line bg-surface p-6 transition hover:border-accent/40">
+              <svg class="h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 3.2 3.2 6v14.8L9 18l6 3 5.8-2.8V3.4L15 6.2 9 3.2Z" />
+                <path d="M9 3.2V18M15 6.2V21" />
+              </svg>
+              <div>
+                <h3 class="text-xs uppercase tracking-[0.2em] text-muted">Zona de cobertura</h3>
+                <p class="mt-2 text-base leading-relaxed text-fg">Villa Adelina, Boulogne, Vicente López, Florida, Munro y alrededores</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="overflow-hidden rounded-xl border border-line bg-surface2">
+            <iframe
+              title="Mapa con la ubicación del Taller Mecánico S&amp;R en Vicente López 1605, Villa Adelina"
+              src="https://www.google.com/maps?q=Vicente+Lopez+1605,+Villa+Adelina,+Buenos+Aires&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="h-[380px] w-full border-0 lg:h-full lg:min-h-[520px]"></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= 5. AGENDAR TURNO ============================= -->
+    <section id="turno" class="hero-texture relative overflow-hidden border-b border-line">
+      <div class="relative z-10 mx-auto max-w-content px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+
+        <div class="mx-auto max-w-3xl text-center">
+          <p class="text-xs uppercase tracking-[0.2em] text-accent">Agendá</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">Reservá tu turno</h2>
+          <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted">Contanos qué le pasa al auto y te confirmamos día y horario por WhatsApp.</p>
+        </div>
+
+        <div class="mx-auto mt-12 max-w-3xl rounded-xl border border-line bg-surface p-6 sm:p-9">
+          <form id="booking-form" novalidate class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+
+            <div class="sm:col-span-1">
+              <label for="name" class="mb-2 block text-sm font-semibold text-fg">Nombre y apellido</label>
+              <input id="name" name="name" type="text" required autocomplete="name" placeholder="Juan Pérez"
+                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
+            </div>
+
+            <div class="sm:col-span-1">
+              <label for="phone" class="mb-2 block text-sm font-semibold text-fg">Teléfono</label>
+              <input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="11 5555-5555"
+                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
+            </div>
+
+            <div class="sm:col-span-1">
+              <label for="vehicle" class="mb-2 block text-sm font-semibold text-fg">Marca y modelo</label>
+              <input id="vehicle" name="vehicle" type="text" required placeholder="Ej: Peugeot 208"
+                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
+            </div>
+
+            <div class="sm:col-span-1">
+              <label for="year" class="mb-2 block text-sm font-semibold text-fg">Año <span class="font-normal text-muted">(opcional)</span></label>
+              <input id="year" name="year" type="number" inputmode="numeric" min="1950" max="2030" placeholder="2016"
+                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
+            </div>
+
+            <div class="sm:col-span-2">
+              <label for="service" class="mb-2 block text-sm font-semibold text-fg">¿Qué necesitás?</label>
+              <div class="relative">
+                <select id="service" name="service" required
+                  class="w-full appearance-none rounded-lg border border-line bg-surface2 px-4 py-3 pr-11 text-base text-fg transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50">
+                  <option value="">Elegí una opción</option>
+                  <option>Mecánica en general</option>
+                  <option>Frenos</option>
+                  <option>Suspensión</option>
+                  <option>Inyección electrónica</option>
+                  <option>Tren delantero</option>
+                  <option>Scaneo computarizado</option>
+                  <option>Aire acondicionado</option>
+                  <option>No sé, necesito diagnóstico</option>
+                </select>
+                <svg class="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </div>
+            </div>
+
+            <div class="sm:col-span-1">
+              <label for="date" class="mb-2 block text-sm font-semibold text-fg">Día preferido <span class="font-normal text-muted">(opcional)</span></label>
+              <input id="date" name="date" type="date"
+                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
+            </div>
+
+            <div class="sm:col-span-1">
+              <label for="slot" class="mb-2 block text-sm font-semibold text-fg">Franja horaria</label>
+              <div class="relative">
+                <select id="slot" name="slot"
+                  class="w-full appearance-none rounded-lg border border-line bg-surface2 px-4 py-3 pr-11 text-base text-fg transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50">
+                  <option>Mañana (9 a 13)</option>
+                  <option>Tarde (14 a 18)</option>
+                </select>
+                <svg class="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+              </div>
+            </div>
+
+            <div class="sm:col-span-2">
+              <label for="message" class="mb-2 block text-sm font-semibold text-fg">Contanos el problema <span class="font-normal text-muted">(opcional)</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Hace un ruido al frenar, se prende la luz de check..."
+                class="w-full resize-y rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50"></textarea>
+            </div>
+
+            <div class="sm:col-span-2">
+              <button type="submit" class="inline-flex w-full items-center justify-center gap-2.5 rounded-lg bg-accent px-6 py-4 text-base font-bold text-ink transition hover:bg-accentHover">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.19-.53.06-.25-.12-1.05-.38-1.99-1.23-.74-.65-1.23-1.46-1.38-1.71-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.35-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.24-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z" /></svg>
+                Pedir turno por WhatsApp
+              </button>
+              <p class="mt-3 text-center text-sm text-muted">Te respondemos en el día. No compartimos tus datos con nadie.</p>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="bg-ink">
+    <div class="mx-auto max-w-content px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+
+        <div>
+          <div class="flex items-center gap-3">
+            <!-- TEMP: reemplazar por logo real del cliente (PNG/SVG) -->
+            <svg class="h-9 w-9 shrink-0 text-accent" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="24" r="22.25" stroke="currentColor" stroke-width="1.5" />
+              <path d="M24 6.5v-4M24 45.5v-4M41.5 24h4M2.5 24h4M36.4 11.6l2.9-2.9M8.7 39.3l2.9-2.9M36.4 36.4l2.9 2.9M8.7 8.7l2.9 2.9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="24" cy="24" r="16.5" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.5" />
+              <text x="24" y="29" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="currentColor" letter-spacing="-0.5">S&amp;R</text>
+            </svg>
+            <span class="text-[15px] font-extrabold tracking-tight text-fg">Taller Mecánico S&amp;R</span>
+          </div>
+          <p class="mt-4 text-sm leading-relaxed text-muted">Taller Mecánico S&amp;R · Villa Adelina, Zona Norte</p>
+        </div>
+
+        <div>
+          <h2 class="text-xs uppercase tracking-[0.2em] text-accent">Contacto</h2>
+          <!-- CONFIRMAR dirección exacta con el cliente -->
+          <address class="mt-4 not-italic text-sm leading-relaxed text-muted">
+            Vicente López 1605<br />
+            Villa Adelina, Buenos Aires
+          </address>
+          <a href="tel:+541158005408" class="mt-3 inline-block text-sm font-semibold text-fg transition hover:text-accent">11 5800-5408</a>
+        </div>
+
+        <div>
+          <h2 class="text-xs uppercase tracking-[0.2em] text-accent">Seguinos</h2>
+          <div class="mt-4 flex items-center gap-3">
+            <a href="https://www.instagram.com/tallermecanico_syr/" target="_blank" rel="noopener" aria-label="Instagram del Taller Mecánico S&amp;R"
+              class="flex h-11 w-11 items-center justify-center rounded-lg border border-line bg-surface text-muted transition hover:border-accent/40 hover:text-accent">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M17.2 6.8h.01" />
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@cristianrivero5112" target="_blank" rel="noopener" aria-label="Canal de YouTube de Cristian Rivero"
+              class="flex h-11 w-11 items-center justify-center rounded-lg border border-line bg-surface text-muted transition hover:border-accent/40 hover:text-accent">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.8-.5-5.6a2.9 2.9 0 0 0-2-2C18.7 4 12 4 12 4s-6.7 0-8.5.4a2.9 2.9 0 0 0-2 2C1 8.2 1 12 1 12s0 3.8.5 5.6c.3 1 1 1.8 2 2C5.3 20 12 20 12 20s6.7 0 8.5-.4a2.9 2.9 0 0 0 2-2C23 15.8 23 12 23 12ZM9.8 15.4V8.6l5.9 3.4-5.9 3.4Z" /></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-12 flex flex-col gap-2 border-t border-line pt-7 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-sm text-muted">&copy; 2026 Taller Mecánico S&amp;R</p>
+        <p class="text-sm text-muted">Sitio desarrollado por Sistemas Simples</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile WhatsApp FAB -->
+  <a href="https://wa.me/5491158005408?text=Hola!%20Vi%20la%20web%20del%20taller%20y%20quer%C3%ADa%20consultar%20por%20un%20turno."
+    target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"
+    class="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-accent text-ink shadow-lg shadow-black/40 transition hover:bg-accentHover md:hidden">
+    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.19-.53.06-.25-.12-1.05-.38-1.99-1.23-.74-.65-1.23-1.46-1.38-1.71-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.35-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.24-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z" /></svg>
+  </a>
+
+  <!-- Structured data for local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Taller Mecánico S&R",
+    "image": "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
+    "telephone": "+541158005408",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Vicente López 1605",
+      "addressLocality": "Villa Adelina",
+      "addressRegion": "Provincia de Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "areaServed": [
+      { "@type": "Place", "name": "Villa Adelina" },
+      { "@type": "Place", "name": "Boulogne" },
+      { "@type": "Place", "name": "Vicente López" },
+      { "@type": "Place", "name": "Florida" },
+      { "@type": "Place", "name": "Munro" },
+      { "@type": "Place", "name": "Zona Norte, Gran Buenos Aires" }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/tallermecanico_syr/",
+      "https://www.youtube.com/@cristianrivero5112"
+    ]
+  }
+  </script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var WHATSAPP_NUMBER = '5491158005408';
+      var form = document.getElementById('booking-form');
+      if (!form) return;
+
+      /**
+       * Formats an ISO date (yyyy-mm-dd) as dd/mm/yyyy for the Argentine reader.
+       * Built manually to avoid timezone shifts from `new Date('yyyy-mm-dd')`.
+       */
+      function formatDate(isoDate) {
+        var parts = String(isoDate).split('-');
+        if (parts.length !== 3) return isoDate;
+        return parts[2] + '/' + parts[1] + '/' + parts[0];
+      }
+
+      function value(id) {
+        var el = document.getElementById(id);
+        return el ? el.value.trim() : '';
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        // Native constraint validation: shows the browser's own error bubbles.
+        if (!form.reportValidity()) return;
+
+        var vehicle = value('vehicle');
+        var year = value('year');
+        var preferredDate = value('date');
+
+        var lines = [
+          'Hola! Quiero pedir un turno en el taller.',
+          '',
+          'Nombre: ' + value('name'),
+          'Teléfono: ' + value('phone'),
+          'Vehículo: ' + vehicle + (year ? ' (' + year + ')' : ''),
+          'Necesito: ' + value('service')
+        ];
+
+        if (preferredDate) lines.push('Día preferido: ' + formatDate(preferredDate));
+
+        var slot = value('slot');
+        if (slot) lines.push('Franja horaria: ' + slot);
+
+        var message = value('message');
+        if (message) {
+          lines.push('');
+          lines.push('Problema: ' + message);
+        }
+
+        lines.push('');
+        lines.push('Gracias!');
+
+        // MVP path: no backend. The form composes a WhatsApp message and hands the
+        // conversation off to the shop's existing channel — zero infrastructure,
+        // zero hosting cost, and the lead lands where the owner already replies.
+        // To upgrade later, POST `lines` to Formspree / a real endpoint here and
+        // keep this window.open as a fallback for offline or blocked requests.
+        var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(url, '_blank', 'noopener');
+      });
+    })();
+  </script>
+
+</body>
+</html>
