@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Taller Mecánico en Villa Adelina | S&amp;R — Mecánica, Frenos y Scanner</title>
-  <meta name="description" content="Taller mecánico en Villa Adelina, Vicente López. Scanner, frenos, suspensión e inyección. Presupuesto claro antes de tocar el auto. Agendá tu turno." />
+  <meta name="description" content="Taller mecánico en Villa Adelina, Vicente López. Scanner, frenos, suspensión e inyección. Presupuesto claro antes de tocar el auto. Consultanos por WhatsApp." />
   <meta name="theme-color" content="#0B0B0C" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://tallermecanicosyr.com.ar/" />
@@ -96,10 +96,6 @@
     /* Dark scrim so Unsplash placeholders sit inside the dark theme. */
     .photo-scrim { background-image: linear-gradient(to top, rgba(11,11,12,0.92) 0%, rgba(11,11,12,0.45) 45%, rgba(11,11,12,0.25) 100%); }
 
-    /* Native date/select controls default to a light UI on dark backgrounds. */
-    input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(1) opacity(0.55); cursor: pointer; }
-    select { -webkit-appearance: none; appearance: none; }
-
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
@@ -135,9 +131,9 @@
         <a href="#ubicacion" class="text-sm font-medium text-muted transition hover:text-fg">Ubicación</a>
       </nav>
 
-      <a href="#turno" class="shrink-0 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-accentHover">
-        <span class="hidden sm:inline">Agendar turno</span>
-        <span class="sm:hidden">Turno</span>
+      <a href="#contacto" class="shrink-0 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-accentHover">
+        <span class="hidden sm:inline">Escribinos</span>
+        <span class="sm:hidden">Contacto</span>
       </a>
     </div>
   </header>
@@ -160,8 +156,8 @@
           </p>
 
           <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a href="#turno" class="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-ink transition hover:bg-accentHover">
-              Agendar turno
+            <a href="#contacto" class="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-base font-semibold text-ink transition hover:bg-accentHover">
+              Pedir presupuesto
               <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
             <a href="https://wa.me/5491158005408?text=Hola!%20Vi%20la%20web%20del%20taller%20y%20quer%C3%ADa%20consultar%20por%20un%20turno." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-surface px-6 py-3.5 text-base font-semibold text-fg transition hover:border-accent/40 hover:bg-surface2">
@@ -290,7 +286,7 @@
           <article class="rounded-xl border border-accent/60 bg-surface p-6 transition hover:border-accent">
             <h3 class="text-lg font-bold tracking-tight text-accent">¿No sabés qué le pasa?</h3>
             <p class="mt-2 text-sm leading-relaxed text-muted">Traelo y lo escaneamos. Te decimos qué falla antes de cobrarte una reparación.</p>
-            <a href="#turno" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-fg transition hover:text-accent">
+            <a href="#contacto" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-fg transition hover:text-accent">
               Pedir diagnóstico
               <span aria-hidden="true">&rarr;</span>
             </a>
@@ -434,96 +430,89 @@
       </div>
     </section>
 
-    <!-- ============================= 5. AGENDAR TURNO ============================= -->
-    <section id="turno" class="hero-texture relative overflow-hidden border-b border-line">
+    <!-- ============================= 5. CONTACTO ============================= -->
+    <section id="contacto" class="hero-texture relative overflow-hidden border-b border-line">
       <div class="relative z-10 mx-auto max-w-content px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
 
         <div class="mx-auto max-w-3xl text-center">
-          <p class="text-xs uppercase tracking-[0.2em] text-accent">Agendá</p>
-          <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">Reservá tu turno</h2>
-          <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted">Contanos qué le pasa al auto y te confirmamos día y horario por WhatsApp.</p>
+          <p class="text-xs uppercase tracking-[0.2em] text-accent">Contacto</p>
+          <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-fg sm:text-4xl">Contanos qué le pasa a tu auto</h2>
+          <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted">Escribinos por WhatsApp y te decimos si podemos verlo esta semana. Te respondemos en el día.</p>
         </div>
 
-        <div class="mx-auto mt-12 max-w-3xl rounded-xl border border-line bg-surface p-6 sm:p-9">
-          <form id="booking-form" novalidate class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        <div class="mx-auto mt-12 max-w-2xl rounded-xl border border-line bg-surface p-6 sm:p-9">
 
-            <div class="sm:col-span-1">
-              <label for="name" class="mb-2 block text-sm font-semibold text-fg">Nombre y apellido</label>
-              <input id="name" name="name" type="text" required autocomplete="name" placeholder="Juan Pérez"
-                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
-            </div>
+          <h3 class="text-xs uppercase tracking-[0.2em] text-muted">Para agilizar, contanos:</h3>
 
-            <div class="sm:col-span-1">
-              <label for="phone" class="mb-2 block text-sm font-semibold text-fg">Teléfono</label>
-              <input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="11 5555-5555"
-                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
-            </div>
+          <ul class="mt-5 flex flex-col gap-3.5">
+            <li class="flex items-start gap-3 text-base leading-relaxed text-fg">
+              <svg class="mt-0.5 h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Marca, modelo y año
+            </li>
+            <li class="flex items-start gap-3 text-base leading-relaxed text-fg">
+              <svg class="mt-0.5 h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Qué síntoma tiene (ruido, luz encendida, tirones...)
+            </li>
+            <li class="flex items-start gap-3 text-base leading-relaxed text-fg">
+              <svg class="mt-0.5 h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Hace cuánto le pasa
+            </li>
+            <li class="flex items-start gap-3 text-base leading-relaxed text-fg">
+              <svg class="mt-0.5 h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+              Qué día te vendría bien acercarlo
+            </li>
+          </ul>
 
-            <div class="sm:col-span-1">
-              <label for="vehicle" class="mb-2 block text-sm font-semibold text-fg">Marca y modelo</label>
-              <input id="vehicle" name="vehicle" type="text" required placeholder="Ej: Peugeot 208"
-                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
-            </div>
+          <a href="https://wa.me/5491158005408?text=Hola!%20Vi%20la%20web%20del%20taller%20y%20quer%C3%ADa%20hacer%20una%20consulta."
+            target="_blank" rel="noopener"
+            class="mt-8 inline-flex w-full items-center justify-center gap-2.5 rounded-lg bg-accent px-6 py-4 text-base font-bold text-ink transition hover:bg-accentHover">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.19-.53.06-.25-.12-1.05-.38-1.99-1.23-.74-.65-1.23-1.46-1.38-1.71-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.35-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.24-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z" /></svg>
+            Escribinos por WhatsApp
+          </a>
 
-            <div class="sm:col-span-1">
-              <label for="year" class="mb-2 block text-sm font-semibold text-fg">Año <span class="font-normal text-muted">(opcional)</span></label>
-              <input id="year" name="year" type="number" inputmode="numeric" min="1950" max="2030" placeholder="2016"
-                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
-            </div>
+          <a href="tel:+541158005408"
+            class="mt-3 inline-flex w-full items-center justify-center gap-2.5 rounded-lg border border-line px-6 py-4 text-base font-semibold text-fg transition hover:border-accent/40 hover:bg-surface2">
+            <svg class="h-5 w-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21.5 16.9v2.9a2 2 0 0 1-2.2 2 19.6 19.6 0 0 1-8.5-3 19.3 19.3 0 0 1-5.9-5.9 19.6 19.6 0 0 1-3-8.6 2 2 0 0 1 2-2.2h2.9a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.7a2 2 0 0 1-.5 2.1L7.7 9.9a15.8 15.8 0 0 0 5.9 5.9l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z" />
+            </svg>
+            Llamar al 11 5800-5408
+          </a>
 
-            <div class="sm:col-span-2">
-              <label for="service" class="mb-2 block text-sm font-semibold text-fg">¿Qué necesitás?</label>
-              <div class="relative">
-                <select id="service" name="service" required
-                  class="w-full appearance-none rounded-lg border border-line bg-surface2 px-4 py-3 pr-11 text-base text-fg transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50">
-                  <option value="">Elegí una opción</option>
-                  <option>Mecánica en general</option>
-                  <option>Frenos</option>
-                  <option>Suspensión</option>
-                  <option>Inyección electrónica</option>
-                  <option>Tren delantero</option>
-                  <option>Scaneo computarizado</option>
-                  <option>Aire acondicionado</option>
-                  <option>No sé, necesito diagnóstico</option>
-                </select>
-                <svg class="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-              </div>
-            </div>
+          <p class="mt-4 text-center text-sm text-muted">Lunes a Viernes de 9 a 18 · Sábados de 9 a 13</p>
 
-            <div class="sm:col-span-1">
-              <label for="date" class="mb-2 block text-sm font-semibold text-fg">Día preferido <span class="font-normal text-muted">(opcional)</span></label>
-              <input id="date" name="date" type="date"
-                class="w-full rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50" />
-            </div>
-
-            <div class="sm:col-span-1">
-              <label for="slot" class="mb-2 block text-sm font-semibold text-fg">Franja horaria</label>
-              <div class="relative">
-                <select id="slot" name="slot"
-                  class="w-full appearance-none rounded-lg border border-line bg-surface2 px-4 py-3 pr-11 text-base text-fg transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50">
-                  <option>Mañana (9 a 13)</option>
-                  <option>Tarde (14 a 18)</option>
-                </select>
-                <svg class="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-              </div>
-            </div>
-
-            <div class="sm:col-span-2">
-              <label for="message" class="mb-2 block text-sm font-semibold text-fg">Contanos el problema <span class="font-normal text-muted">(opcional)</span></label>
-              <textarea id="message" name="message" rows="4" placeholder="Hace un ruido al frenar, se prende la luz de check..."
-                class="w-full resize-y rounded-lg border border-line bg-surface2 px-4 py-3 text-base text-fg placeholder:text-muted/60 transition focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50"></textarea>
-            </div>
-
-            <div class="sm:col-span-2">
-              <button type="submit" class="inline-flex w-full items-center justify-center gap-2.5 rounded-lg bg-accent px-6 py-4 text-base font-bold text-ink transition hover:bg-accentHover">
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.19-.53.06-.25-.12-1.05-.38-1.99-1.23-.74-.65-1.23-1.46-1.38-1.71-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.44.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.44-.06-.12-.56-1.35-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.24-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29Z" /></svg>
-                Pedir turno por WhatsApp
-              </button>
-              <p class="mt-3 text-center text-sm text-muted">Te respondemos en el día. No compartimos tus datos con nadie.</p>
-            </div>
-
-          </form>
         </div>
+
+        <ul class="mx-auto mt-8 grid max-w-4xl grid-cols-1 gap-4 sm:grid-cols-3">
+          <li class="flex items-center gap-3.5 rounded-xl border border-line bg-surface p-5 transition hover:border-accent/40">
+            <svg class="h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 6.8V12l3.4 2" />
+            </svg>
+            <span class="text-sm font-semibold leading-snug text-fg">Respondemos en el día</span>
+          </li>
+          <li class="flex items-center gap-3.5 rounded-xl border border-line bg-surface p-5 transition hover:border-accent/40">
+            <svg class="h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2.8h12a1 1 0 0 1 1 1v16.4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3.8a1 1 0 0 1 1-1Z" />
+              <path d="M8.6 7.8h6.8M8.6 12h6.8M8.6 16.2h4" />
+            </svg>
+            <span class="text-sm font-semibold leading-snug text-fg">Presupuesto antes de tocar el auto</span>
+          </li>
+          <li class="flex items-center gap-3.5 rounded-xl border border-line bg-surface p-5 transition hover:border-accent/40">
+            <svg class="h-6 w-6 shrink-0 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10.2c0 5.8-8 11.8-8 11.8s-8-6-8-11.8a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.75" />
+            </svg>
+            <span class="text-sm font-semibold leading-snug text-fg">Villa Adelina, Zona Norte</span>
+          </li>
+        </ul>
 
       </div>
     </section>
@@ -636,73 +625,6 @@
       "https://www.youtube.com/@cristianrivero5112"
     ]
   }
-  </script>
-
-  <script>
-    (function () {
-      'use strict';
-
-      var WHATSAPP_NUMBER = '5491158005408';
-      var form = document.getElementById('booking-form');
-      if (!form) return;
-
-      /**
-       * Formats an ISO date (yyyy-mm-dd) as dd/mm/yyyy for the Argentine reader.
-       * Built manually to avoid timezone shifts from `new Date('yyyy-mm-dd')`.
-       */
-      function formatDate(isoDate) {
-        var parts = String(isoDate).split('-');
-        if (parts.length !== 3) return isoDate;
-        return parts[2] + '/' + parts[1] + '/' + parts[0];
-      }
-
-      function value(id) {
-        var el = document.getElementById(id);
-        return el ? el.value.trim() : '';
-      }
-
-      form.addEventListener('submit', function (event) {
-        event.preventDefault();
-
-        // Native constraint validation: shows the browser's own error bubbles.
-        if (!form.reportValidity()) return;
-
-        var vehicle = value('vehicle');
-        var year = value('year');
-        var preferredDate = value('date');
-
-        var lines = [
-          'Hola! Quiero pedir un turno en el taller.',
-          '',
-          'Nombre: ' + value('name'),
-          'Teléfono: ' + value('phone'),
-          'Vehículo: ' + vehicle + (year ? ' (' + year + ')' : ''),
-          'Necesito: ' + value('service')
-        ];
-
-        if (preferredDate) lines.push('Día preferido: ' + formatDate(preferredDate));
-
-        var slot = value('slot');
-        if (slot) lines.push('Franja horaria: ' + slot);
-
-        var message = value('message');
-        if (message) {
-          lines.push('');
-          lines.push('Problema: ' + message);
-        }
-
-        lines.push('');
-        lines.push('Gracias!');
-
-        // MVP path: no backend. The form composes a WhatsApp message and hands the
-        // conversation off to the shop's existing channel — zero infrastructure,
-        // zero hosting cost, and the lead lands where the owner already replies.
-        // To upgrade later, POST `lines` to Formspree / a real endpoint here and
-        // keep this window.open as a fallback for offline or blocked requests.
-        var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
-        window.open(url, '_blank', 'noopener');
-      });
-    })();
   </script>
 
 </body>
